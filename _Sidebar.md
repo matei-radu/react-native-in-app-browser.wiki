@@ -2,5 +2,5 @@
 * [Settings](https://github.com/matt-block/react-native-in-app-browser/wiki/Settings)
   * [Settings - Android](https://github.com/matt-block/react-native-in-app-browser/wiki/Settings---Android)
   * [Settings - iOS](https://github.com/matt-block/react-native-in-app-browser/wiki/Settings---iOS)
-* [Deprecation Migration Guides](https://github.com/matt-block/react-native-in-app-browser/wiki/Deprecation-Migration-Guides)
+* [Upgrade Guides](https://github.com/matt-block/react-native-in-app-browser/wiki/Deprecation-Migration-Guides)
   * [v1.x -> v2.x](https://github.com/matt-block/react-native-in-app-browser/wiki/1.x-to-2.x)
