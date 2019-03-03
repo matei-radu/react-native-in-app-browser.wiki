@@ -53,7 +53,6 @@ async onClickHandler() {
 }
 ```
 
-## Reference
 ### `InAppBrowser.configure(settings)`
 #### Parameters
 * `settings`: A [`Settings`](https://github.com/matt-block/react-native-in-app-browser/wiki/Settings) object with settings for each platform.
@@ -92,7 +91,6 @@ InAppBrowser.open("https://www.wikipedia.org/", {
 });
 ```
 
-## Reference
 ### `InAppBrowser.close()`
 #### Return
 `undefined`
