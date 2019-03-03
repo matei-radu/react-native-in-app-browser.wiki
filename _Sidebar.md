@@ -1,5 +1,5 @@
 * [Home](https://github.com/matt-block/react-native-in-app-browser/wiki/Home)
-* [Settings](https://github.com/matt-block/react-native-in-app-browser/wiki/Settings)
+* [`InAppBrowser.configure()`](https://github.com/matt-block/react-native-in-app-browser/wiki/Settings)
   * [Android](https://github.com/matt-block/react-native-in-app-browser/wiki/Settings---Android)
   * [iOS](https://github.com/matt-block/react-native-in-app-browser/wiki/Settings---iOS)
 * [Migration Guides](https://github.com/matt-block/react-native-in-app-browser/wiki/Migration-Guides)
