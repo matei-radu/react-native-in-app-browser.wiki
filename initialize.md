@@ -10,7 +10,7 @@ If you're still using this function, check [Migrating from 1.x to 2.x](https://g
 `undefined`
 
 #### Description
-`initialize` will apply the provided settings for all new [`InAppBrowser.open(url [, settings])`](#inappbrowseropenurl--settings) invocations.
+`initialize` will apply the provided settings for all new [`InAppBrowser.open(url [, settings])`](https://github.com/matt-block/react-native-in-app-browser/wiki/InAppBrowser#inappbrowseropenurl--settings) invocations.
 
 This method comes in useful when you have consistent settings across most of your usages so you don't have to pass `settings` each time you invoke `open`.
 
