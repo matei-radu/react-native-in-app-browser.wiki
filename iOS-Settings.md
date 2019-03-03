@@ -1,4 +1,5 @@
 ## Behavior
+* All properties are optional.
 * If a property is set incorrectly the configuration process will not fail and its default value will be used instead.
 * If a property is not available at runtime because the device is running an older iOS version, the configuration process will not fail and the property will be skipped entirely.
 
