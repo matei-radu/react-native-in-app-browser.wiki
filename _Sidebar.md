@@ -1,4 +1,6 @@
 * [Home](https://github.com/matt-block/react-native-in-app-browser/wiki/Home)
+* [API](https://github.com/matt-block/react-native-in-app-browser/wiki/Api)
+  * [`InAppBrowser`](https://github.com/matt-block/react-native-in-app-browser/wiki/InAppBrowser)
 * [Settings](https://github.com/matt-block/react-native-in-app-browser/wiki/Settings)
   * [Android](https://github.com/matt-block/react-native-in-app-browser/wiki/Android-Settings)
   * [iOS](https://github.com/matt-block/react-native-in-app-browser/wiki/iOS-Settings)
