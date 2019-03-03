@@ -1,3 +1,6 @@
+## Behavior
+* If a property is set incorrectly the configuration process will not fail and its default value will be used instead.
+* [Chrome Custom Tabs](https://developer.chrome.com/multidevice/android/customtabs) is not Chrome specific and other browsers, like [Firefox](https://www.mozilla.org/en-US/firefox/android/57.0/releasenotes/#developer) and [Samsung Internet](https://medium.com/samsung-internet-dev/custom-tabs-for-samsung-internet-8563e4754b22), support it. However, implementation across different browsers may vary and so could the results of applying these settings.
 ## `SettingsAndroid` object
 ```javascript
 {
