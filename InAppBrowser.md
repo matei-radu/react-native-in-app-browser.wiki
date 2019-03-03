@@ -100,7 +100,7 @@ InAppBrowser.open("https://www.wikipedia.org/", {
 #### Description
 `close` will, you guessed it, close the currently open in-app browser instance.
 
-This doest not work on Android since Chrome Custom Tabs do not expose such functionality, making this method iOS specific.
+This doest not work on Android since Chrome Custom Tabs do not expose such functionality, effectively making this method iOS specific.
 
 #### Example
 ```javascript
