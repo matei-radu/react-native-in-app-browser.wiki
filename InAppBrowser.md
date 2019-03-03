@@ -3,7 +3,7 @@ Since release [`1.4.0`](https://github.com/matt-block/react-native-in-app-browse
 If you're still using the now deprecated functions, check [Migrating from 1.x to 2.x](https://github.com/matt-block/react-native-in-app-browser/wiki/Migrating-from-1.x-to-2.x) in preparation for the next major release expected for June 2019.
 
 ## Methods
-* [`InAppBrowser.open(url [, settings])`]()
+* [`InAppBrowser.open(url [, settings])`](#inappbrowseropenurl--settings)
 * [`InAppBrowser.configure(settings)`]()
 * [`InAppBrowser.close()`]()
 
