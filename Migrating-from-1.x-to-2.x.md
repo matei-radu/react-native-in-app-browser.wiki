@@ -1,5 +1,4 @@
-## Deprecated features
-Some functions have been deprecated and will be removed in version `2.0.0` which is scheduled for release on June 1st 2019. You can check the rationale behind these braking changes [here](https://github.com/matt-block/react-native-in-app-browser/issues/19).
+Some functions have been deprecated in version [`1.4.0`](https://github.com/matt-block/react-native-in-app-browser/releases/tag/v1.4.0) and are scheduled for removal in `2.0.0` which is expected to be released on June 1st 2019. You can check the rationale behind these braking changes [here](https://github.com/matt-block/react-native-in-app-browser/issues/19).
 
 The affected features are:
 
