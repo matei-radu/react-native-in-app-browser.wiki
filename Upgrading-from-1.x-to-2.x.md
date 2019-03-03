@@ -1,19 +1,15 @@
 ## Deprecated features
-
-Some functions have been deprecated and will be removed in version `2.0.0` which
-is scheduled for release on June 1st 2019. You can check the rationale behind
-these braking changes [here](https://github.com/matt-block/react-native-in-app-browser/issues/19).
+Some functions have been deprecated and will be removed in version `2.0.0` which is scheduled for release on June 1st 2019. You can check the rationale behind these braking changes [here](https://github.com/matt-block/react-native-in-app-browser/issues/19).
 
 The affected features are:
 
-- `openInApp`
-- `initialize`
-- `closeInAppInstance`
+- [`openInApp`](#openInApp)
+- [`initialize`](#initialize)
+- [`closeInAppInstance`](#closeInAppInstance)
 
 Below are migration paths for the deprecated features.
 
 ### openInApp
-
 This function is now exposed as the method `open` of the object `InAppBrowser`.
 Both functions share the same signature.
 
@@ -34,7 +30,6 @@ openInApp("https://www.wikipedia.org/").catch(error => {
 ```
 
 ### initialize
-
 This function is now exposed as the method `configure` of the object `InAppBrowser`.
 Both functions share the same signature.
 
@@ -62,7 +57,6 @@ initialize({
 ```
 
 ### closeInAppInstance
-
 This function is now exposed as the method `close` of the object `InAppBrowser`.
 Both functions share the same signature.
 
