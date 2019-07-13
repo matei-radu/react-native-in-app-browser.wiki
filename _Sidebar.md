@@ -9,3 +9,4 @@
   * [iOS](https://github.com/matt-block/react-native-in-app-browser/wiki/iOS-Settings)
 * [Migration Guides](https://github.com/matt-block/react-native-in-app-browser/wiki/Migration-Guides)
   * [1.x -> 2.x](https://github.com/matt-block/react-native-in-app-browser/wiki/Migrating-from-1.x-to-2.x)
+  * [2.x -> 3.x](https://github.com/matt-block/react-native-in-app-browser/wiki/Migrating-from-2.x-to-3.x)
